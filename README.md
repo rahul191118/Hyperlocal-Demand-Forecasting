@@ -115,4 +115,3 @@ This project demonstrates an **end-to-end analytics workflow** — from descript
 
 ## 👤 Author
 **Rahul Kumar Saini**  
-Production & Industrial Engineering | Supply Chain & Data Analytics
